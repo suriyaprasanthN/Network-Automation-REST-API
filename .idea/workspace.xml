@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="bfe0753a-79e1-4c92-85ef-12953abc173b" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="9.64913824543505E-249" />
+      <entry key="MS500" value="2.9529262102625E-50" />
+      <entry key="S2" value="6.871580499210725E-13" />
+      <entry key="S5" value="2.407881177425905E-5" />
+      <entry key="S10" value="0.008319153429519832" />
+      <entry key="S30" value="0.4248916967789748" />
+      <entry key="S60" value="1.4530676610512672" />
+      <entry key="M2" value="4.490614862854019" />
+      <entry key="M5" value="13.32041375196968" />
+      <entry key="M10" value="24.758794000947717" />
+      <entry key="M15" value="33.405734560453155" />
+      <entry key="M30" value="48.53643838828847" />
+      <entry key="H1" value="60.43231925691524" />
+      <entry key="H2" value="68.01652503518541" />
+      <entry key="H4" value="72.31622204017471" />
+      <entry key="D1" value="76.1910983463972" />
+      <entry key="W1" value="76.88372832305645" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0000000025799674" />
+      <entry key="MS500" value="1.0191567946883306" />
+      <entry key="S2" value="1.3720323548571907" />
+      <entry key="S5" value="1.6733421213764066" />
+      <entry key="S10" value="1.822899915643767" />
+      <entry key="S30" value="2.0691393151196236" />
+      <entry key="S60" value="2.3511812604160864" />
+      <entry key="M2" value="2.738052171701244" />
+      <entry key="M5" value="3.7780749403567033" />
+      <entry key="M10" value="5.938302210083263" />
+      <entry key="M15" value="7.8455648239628095" />
+      <entry key="M30" value="11.335909660135473" />
+      <entry key="H1" value="14.118864406669655" />
+      <entry key="H2" value="15.896205232477914" />
+      <entry key="H4" value="16.90348067886348" />
+      <entry key="D1" value="17.81069457160791" />
+      <entry key="W1" value="17.972791054912932" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.911113853758295E-6" />
+      <entry key="MS500" value="0.08371477276455092" />
+      <entry key="S2" value="0.8020760836651206" />
+      <entry key="S5" value="1.3702505779083949" />
+      <entry key="S10" value="1.6613161845523772" />
+      <entry key="S30" value="2.4100556934155826" />
+      <entry key="S60" value="3.7350704686991123" />
+      <entry key="M2" value="7.163167303497997" />
+      <entry key="M5" value="17.042700846650863" />
+      <entry key="M10" value="30.652625533479252" />
+      <entry key="M15" value="41.21370848176297" />
+      <entry key="M30" value="59.84671075772523" />
+      <entry key="H1" value="74.53568865633201" />
+      <entry key="H2" value="83.90413000272548" />
+      <entry key="H4" value="89.21516080185891" />
+      <entry key="D1" value="94.00099960506421" />
+      <entry key="W1" value="94.85640511974378" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3Mku8ChczyMizggX3dtRyuhqyak" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+    <option name="showScratchesAndConsoles" value="false" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.01_eve_login_and_device_provisioning.executor": "Run",
+    "Python.eve-ng_log.executor": "Run",
+    "Python.login.executor": "Run",
+    "Python.mail.executor": "Run",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "//wsl.localhost/Ubuntu/home/linux/Network-Automation/REST-API",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "run.code.analysis.last.selected.profile": "pProject Default",
+    "settings.editor.selected.configurable": "preferences.intentionPowerPack",
+    "to.speed.mode.migration.done": "true"
+  },
+  "keyToStringList": {
+    "com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File": [
+      "TEXT"
+    ]
+  }
+}]]></component>
+  <component name="PyConsoleOptionsProvider">
+    <option name="myPythonConsoleState">
+      <console-settings is-module-sdk="true">
+        <option name="myUseModuleSdk" value="true" />
+      </console-settings>
+    </option>
+  </component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="\\wsl.localhost\Ubuntu\home\linux\Network-Automation\REST-API" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="eve-ng_log" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="REST-API" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="\\wsl.localhost\Ubuntu\home\linux\Network-Automation\REST-API\.venv" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/EVE-NG_API" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="false" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/EVE-NG_API/eve-ng_log.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="bfe0753a-79e1-4c92-85ef-12953abc173b" name="Changes" comment="" />
+      <created>1795906724732</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795906724732</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
