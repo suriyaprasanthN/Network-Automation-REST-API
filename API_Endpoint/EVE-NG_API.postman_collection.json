@@ -1,0 +1,48 @@
+{
+  "info": {
+    "_postman_id": "13774782-85c4-49bd-9549-2040e2dd2738",
+    "name": "EVE-NG_API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "30676923",
+    "_collection_link": "https://go.postman.co/collection/30676923-13774782-85c4-49bd-9549-2040e2dd2738?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "API endpoint",
+      "item": [
+        {
+          "name": "01 EVE-NG Login",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"username\":\"admin\",\"password\":\"eve\",\"html5\":\"-1\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://192.168.117.132/api/auth/login",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "117",
+                "132"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
